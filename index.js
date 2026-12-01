@@ -7,7 +7,7 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 const express = require("express")
 const cors = require("cors")
 const router = require('./routes/route')
-require('../book-server/config/db')
+require('./config/db')
 
 
 //create server using express
